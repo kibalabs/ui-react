@@ -56,29 +56,29 @@
     "src/dropzone/styles.scss"
   ],
   "dependencies": {
-    "@kibalabs/core": "^0.7.2-next.13",
+    "@kibalabs/core": "^0.7.2-next.14",
     "lazysizes": "^5.3.2",
     "markdown-to-jsx": "^9.10.6"
   },
   "devDependencies": {
-    "@kibalabs/build": "0.14.2-next.19",
+    "@kibalabs/build": "0.14.2-next.20",
     "@material-design-icons/svg": "0.14.15",
-    "@storybook/addon-docs": "10.6.7",
-    "@storybook/react-vite": "10.6.7",
+    "@storybook/addon-docs": "10.6.8",
+    "@storybook/react-vite": "10.6.8",
     "@types/node": "26.6.6",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
     "bootstrap-icons": "1.13.2",
     "feather-icons": "4.29.2",
-    "ionicons": "8.1.0",
+    "ionicons": "8.1.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-dropzone": "20.2.0",
+    "react-dropzone": "20.2.1",
     "react-hot-toast": "2.6.1",
-    "react-router": "8.5.1",
+    "react-router": "8.5.2",
     "remark-gfm": "4.0.1",
     "remixicon": "4.9.1",
-    "storybook": "10.6.7"
+    "storybook": "10.6.8"
   },
   "peerDependencies": {
     "@material-design-icons/svg": ">=0.14.0",
