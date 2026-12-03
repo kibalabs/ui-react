@@ -12,27 +12,27 @@ import './styles.scss';
 // NOTE(krishan711): if the child of the stack.item declares 100% height (on vertical stack) it doesn't work on safari unless it has flex-basis: 0 (https://github.com/philipwalton/flexbugs/issues/197)
 
 export interface IStackItemProps extends IOptionalSingleAnyChildProps {
-  // eslint-disable-next-line react/no-unused-prop-types
+  // eslint-disable-next-line react-js/no-unused-prop-types
   className?: string;
-  // eslint-disable-next-line react/no-unused-prop-types
+  // eslint-disable-next-line react-js/no-unused-prop-types
   growthFactor?: number;
-  // eslint-disable-next-line react/no-unused-prop-types
+  // eslint-disable-next-line react-js/no-unused-prop-types
   shrinkFactor?: number;
-  // eslint-disable-next-line react/no-unused-prop-types
+  // eslint-disable-next-line react-js/no-unused-prop-types
   baseSize?: string;
-  // eslint-disable-next-line react/no-unused-prop-types
+  // eslint-disable-next-line react-js/no-unused-prop-types
   isHidden?: boolean;
-  // eslint-disable-next-line react/no-unused-prop-types
+  // eslint-disable-next-line react-js/no-unused-prop-types
   alignment?: Alignment;
-  // eslint-disable-next-line react/no-unused-prop-types
+  // eslint-disable-next-line react-js/no-unused-prop-types
   gutterBefore?: PaddingSizeProp;
-  // eslint-disable-next-line react/no-unused-prop-types
+  // eslint-disable-next-line react-js/no-unused-prop-types
   gutterAfter?: PaddingSizeProp;
-  // eslint-disable-next-line react/no-unused-prop-types
+  // eslint-disable-next-line react-js/no-unused-prop-types
   shouldShrinkBelowContentSize?: boolean;
 }
 
-// eslint-disable-next-line unused-imports/no-unused-vars
+// eslint-disable-next-line no-unused-vars
 export function StackItem(props: IStackItemProps): React.ReactElement {
   return <React.Fragment />;
 }

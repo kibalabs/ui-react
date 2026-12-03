@@ -26,7 +26,7 @@ interface IMarkdownTextProps {
   textTag?: TextTag;
 }
 
-export const MarkdownText = React.memo((props: IMarkdownTextProps): React.ReactElement => {
+const MarkdownTextComponent = function MarkdownTextComponent(props: IMarkdownTextProps): React.ReactElement {
   const content = props.source.replace(/\n\n/g, '\n<br/>').replace(/\n/g, '  \n');
 
   return (
@@ -54,6 +54,7 @@ export const MarkdownText = React.memo((props: IMarkdownTextProps): React.ReactE
       </MarkdownToJsx>
     </PrettyText>
   );
-}, deepCompare);
+};
+export const MarkdownText = React.memo(MarkdownTextComponent, deepCompare);
 
 MarkdownText.displayName = 'KibaMarkdownText';

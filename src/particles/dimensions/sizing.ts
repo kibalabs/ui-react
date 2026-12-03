@@ -21,14 +21,14 @@ export const getScreenSizeValue = (size: ScreenSize): number => {
 export enum PaddingSize {
   None = 'none',
   Default = 'default',
-  Narrow = 'Narrow1',
   // eslint-disable-next-line @typescript-eslint/no-duplicate-enum-values
+  Narrow = 'Narrow1',
   Narrow1 = 'Narrow1',
   Narrow2 = 'Narrow2',
   Narrow3 = 'Narrow3',
   Narrow4 = 'Narrow4',
-  Wide = 'Wide1',
   // eslint-disable-next-line @typescript-eslint/no-duplicate-enum-values
+  Wide = 'Wide1',
   Wide1 = 'Wide1',
   Wide2 = 'Wide2',
   Wide3 = 'Wide3',
