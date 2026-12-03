@@ -56,12 +56,12 @@
     "src/dropzone/styles.scss"
   ],
   "dependencies": {
-    "@kibalabs/core": "^0.7.2-next.14",
+    "@kibalabs/core": "^0.7.2-next.15",
     "lazysizes": "^5.3.2",
     "markdown-to-jsx": "^9.10.6"
   },
   "devDependencies": {
-    "@kibalabs/build": "0.14.2-next.21",
+    "@kibalabs/build": "0.14.2-next.23",
     "@material-design-icons/svg": "0.14.15",
     "@storybook/addon-docs": "10.6.8",
     "@storybook/react-vite": "10.6.8",
