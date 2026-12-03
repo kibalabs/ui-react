@@ -7,23 +7,23 @@ import './styles.scss';
 import { Alignment } from '../../model';
 
 interface ILayerProps extends IOptionalSingleAnyChildProps {
-  // eslint-disable-next-line react/no-unused-prop-types
+  // eslint-disable-next-line react-js/no-unused-prop-types
   className?: string;
-  // eslint-disable-next-line react/no-unused-prop-types
+  // eslint-disable-next-line react-js/no-unused-prop-types
   isFullWidth?: boolean;
-  // eslint-disable-next-line react/no-unused-prop-types
+  // eslint-disable-next-line react-js/no-unused-prop-types
   isFullHeight?: boolean;
-  // eslint-disable-next-line react/no-unused-prop-types
+  // eslint-disable-next-line react-js/no-unused-prop-types
   isStatic?: boolean;
-  // eslint-disable-next-line react/no-unused-prop-types
+  // eslint-disable-next-line react-js/no-unused-prop-types
   alignmentVertical?: Alignment;
-  // eslint-disable-next-line react/no-unused-prop-types
+  // eslint-disable-next-line react-js/no-unused-prop-types
   alignmentHorizontal?: Alignment;
-  // eslint-disable-next-line react/no-unused-prop-types
+  // eslint-disable-next-line react-js/no-unused-prop-types
   shouldPassThroughTouches?: boolean;
 }
 
-// eslint-disable-next-line unused-imports/no-unused-vars
+// eslint-disable-next-line no-unused-vars
 export function Layer(props: ILayerProps): React.ReactElement {
   return (
     <React.Fragment />

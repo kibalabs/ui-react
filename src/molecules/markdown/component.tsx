@@ -101,7 +101,7 @@ export interface IMarkdownProps {
   shouldEnableHtmlParsing?: boolean;
 }
 
-export const Markdown = React.memo((props: IMarkdownProps): React.ReactElement => {
+const MarkdownComponent = function MarkdownComponent(props: IMarkdownProps): React.ReactElement {
   return (
     <Box
       id={props.id}
@@ -169,6 +169,7 @@ export const Markdown = React.memo((props: IMarkdownProps): React.ReactElement =
       </MarkdownToJsx>
     </Box>
   );
-}, deepCompare);
+};
+export const Markdown = React.memo(MarkdownComponent, deepCompare);
 
 Markdown.displayName = 'KibaMarkdown';
