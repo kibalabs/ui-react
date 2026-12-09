@@ -4,8 +4,10 @@ import { getClassName } from '@kibalabs/core';
 import { OptionalProppedElement } from '@kibalabs/core/react';
 
 import './styles.scss';
-import { IComponentProps } from '../../model';
-import { IIconProps, PaddingSize, Spacing } from '../../particles';
+import type { IComponentProps } from '../../model/componentProps';
+import { PaddingSize } from '../../particles/dimensions/sizing';
+import type { IIconProps } from '../../particles/icon';
+import { Spacing } from '../../particles/spacing';
 
 
 export interface IPillProps extends IComponentProps {

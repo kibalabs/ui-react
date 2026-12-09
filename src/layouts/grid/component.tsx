@@ -4,7 +4,9 @@ import { getClassName } from '@kibalabs/core';
 import { flattenChildren, IMultiChildProps, IOptionalSingleAnyChildProps } from '@kibalabs/core/react';
 
 import './styles.scss';
-import { Alignment, getFlexContentAlignment, getFlexItemAlignment, getPaddingSizeCss, PaddingSize, PaddingSizeProp } from '../..';
+import { Alignment, getFlexContentAlignment, getFlexItemAlignment } from '../../model/alignment';
+import { getPaddingSizeCss, PaddingSize } from '../../particles/dimensions/sizing';
+import type { PaddingSizeProp } from '../../particles/dimensions/sizing';
 import { ResponsiveField } from '../../util';
 import { IPaddingViewPaddingProps, PaddingView } from '../../wrappers/paddingView';
 

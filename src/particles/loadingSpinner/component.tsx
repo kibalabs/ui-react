@@ -3,7 +3,7 @@ import React from 'react';
 import { getClassName } from '@kibalabs/core';
 
 import './styles.scss';
-import { IComponentProps } from '../..';
+import type { IComponentProps } from '../../model/componentProps';
 
 
 interface ILoadingSpinnerProps extends IComponentProps {

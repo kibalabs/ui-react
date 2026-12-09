@@ -2,9 +2,9 @@ import React from 'react';
 
 import { getClassName, KibaException } from '@kibalabs/core';
 
-import { IMoleculeProps } from '..';
 import { LinkBase } from '../../atoms/linkBase';
 import { Image } from '../../particles/image';
+import type { IMoleculeProps } from '../moleculeProps';
 
 // NOTE(krishan711): each badge is in its own chunk (they're 7-20kb each) so apps only load the ones they show
 const BADGE_LOADERS: Record<string, () => Promise<{ default: string }>> = {

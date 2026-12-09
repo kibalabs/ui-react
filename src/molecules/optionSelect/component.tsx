@@ -3,11 +3,16 @@ import React from 'react';
 import { getClassName } from '@kibalabs/core';
 
 import './styles.scss';
-import { IListItemProps, List, SingleLineInput } from '../..';
-import { Box, KibaIcon, Placement, Portal, Text } from '../../particles';
+import type { IListItemProps } from '../../atoms/listItem';
+import { Box } from '../../particles/box';
+import { KibaIcon } from '../../particles/kibaIcon';
+import { Placement, Portal } from '../../particles/portal';
+import { Text } from '../../particles/text';
 import { getVariant } from '../../util';
-import { HidingView } from '../../wrappers';
+import { HidingView } from '../../wrappers/hidingView';
+import { List } from '../list/component';
 import { IMoleculeProps } from '../moleculeProps';
+import { SingleLineInput } from '../singleLineInput/component';
 
 export interface IOption {
   text: string;

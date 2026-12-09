@@ -3,8 +3,10 @@ import React from 'react';
 import { getClassName } from '@kibalabs/core';
 
 import './styles.scss';
-import { IComponentProps } from '../../model';
-import { Icon, PaddingSize, Spacing } from '../../particles';
+import type { IComponentProps } from '../../model/componentProps';
+import { PaddingSize } from '../../particles/dimensions/sizing';
+import { Icon } from '../../particles/icon';
+import { Spacing } from '../../particles/spacing';
 
 
 interface ICheckBoxProps extends IComponentProps {

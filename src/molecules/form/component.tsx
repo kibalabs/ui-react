@@ -3,9 +3,10 @@ import React from 'react';
 import { getClassName } from '@kibalabs/core';
 import { ISingleAnyChildProps } from '@kibalabs/core/react';
 
-import { Alignment } from '../..';
-import { LayerContainer } from '../../layouts';
-import { Box, LoadingSpinner } from '../../particles';
+import { LayerContainer } from '../../layouts/layerContainer';
+import { Alignment } from '../../model/alignment';
+import { Box } from '../../particles/box';
+import { LoadingSpinner } from '../../particles/loadingSpinner';
 import { IMoleculeProps } from '../moleculeProps';
 
 interface IFormProps extends IMoleculeProps, ISingleAnyChildProps {

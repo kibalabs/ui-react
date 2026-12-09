@@ -2,7 +2,8 @@ import React from 'react';
 
 import { KibaException } from '@kibalabs/core';
 
-import { IComponentProps, WebView } from '../..';
+import { WebView } from '../../atoms/webView';
+import type { IComponentProps } from '../../model/componentProps';
 import { IImageProps, Image } from '../image';
 import { Video } from '../video';
 
@@ -101,7 +102,7 @@ export function Media({
   }, [props.source, isVideo, isImage]);
 
   React.useEffect((): void => {
-    updateContentType();
+    void updateContentType();
   }, [updateContentType]);
 
   return (isVideo || mediaType === 'video') ? (

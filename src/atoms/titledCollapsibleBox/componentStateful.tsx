@@ -4,7 +4,7 @@ import { getClassName } from '@kibalabs/core';
 import { ISingleAnyChildProps } from '@kibalabs/core/react';
 
 import { TitledCollapsibleBox } from './component';
-import { IComponentProps } from '../../model';
+import type { IComponentProps } from '../../model/componentProps';
 
 interface IStatefulTitledCollapsibleBoxProps extends IComponentProps, ISingleAnyChildProps {
   title: string;

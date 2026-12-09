@@ -4,8 +4,8 @@ import { getClassName } from '@kibalabs/core';
 import { ISingleAnyChildProps } from '@kibalabs/core/react';
 
 import './styles.scss';
-import { IComponentProps } from '../../model';
-import { HidingView } from '../../wrappers';
+import type { IComponentProps } from '../../model/componentProps';
+import { HidingView } from '../../wrappers/hidingView';
 
 
 export interface IInputWrapperProps extends IComponentProps, ISingleAnyChildProps {

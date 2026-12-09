@@ -4,9 +4,9 @@ import { getClassName } from '@kibalabs/core';
 import { ISingleAnyChildProps } from '@kibalabs/core/react';
 
 import './styles.scss';
-import { IComponentProps } from '../../model';
-import { KibaIcon } from '../../particles';
-import { HidingView } from '../../wrappers';
+import type { IComponentProps } from '../../model/componentProps';
+import { KibaIcon } from '../../particles/kibaIcon';
+import { HidingView } from '../../wrappers/hidingView';
 
 
 interface ICollapsibleBoxProps extends IComponentProps, ISingleAnyChildProps {

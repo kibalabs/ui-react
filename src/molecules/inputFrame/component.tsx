@@ -3,10 +3,14 @@ import React from 'react';
 import { getClassName } from '@kibalabs/core';
 import { ISingleAnyChildProps, OptionalProppedElement } from '@kibalabs/core/react';
 
-import { InputWrapper } from '../../atoms';
-import { Stack } from '../../layouts';
-import { Alignment, Direction } from '../../model';
-import { IIconProps, LoadingSpinner, PaddingSize, Spacing } from '../../particles';
+import { InputWrapper } from '../../atoms/inputWrapper';
+import { Stack } from '../../layouts/stack';
+import { Alignment } from '../../model/alignment';
+import { Direction } from '../../model/direction';
+import { PaddingSize } from '../../particles/dimensions/sizing';
+import type { IIconProps } from '../../particles/icon';
+import { LoadingSpinner } from '../../particles/loadingSpinner';
+import { Spacing } from '../../particles/spacing';
 import { IMoleculeProps } from '../moleculeProps';
 
 export interface IInputFrameProps extends IMoleculeProps, ISingleAnyChildProps {

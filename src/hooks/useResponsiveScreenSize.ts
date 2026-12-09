@@ -2,7 +2,7 @@ import React from 'react';
 
 import { useWindowSize } from '@kibalabs/core/react';
 
-import { getScreenSizeValue, ScreenSize } from '../particles';
+import { getScreenSizeValue, ScreenSize } from '../particles/dimensions/sizing';
 
 export const ResponsiveScreenSizeContext = React.createContext<ScreenSize>(ScreenSize.Base);
 

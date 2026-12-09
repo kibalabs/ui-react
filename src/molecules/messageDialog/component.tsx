@@ -1,9 +1,15 @@
 import React from 'react';
 
-import { Button, Dialog, IconButton } from '../../atoms';
-import { Stack } from '../../layouts';
-import { Alignment, Direction } from '../../model';
-import { KibaIcon, PaddingSize, Spacing, Text, TextAlignment } from '../../particles';
+import { Button } from '../../atoms/button';
+import { Dialog } from '../../atoms/dialog';
+import { IconButton } from '../../atoms/iconButton';
+import { Stack } from '../../layouts/stack';
+import { Alignment } from '../../model/alignment';
+import { Direction } from '../../model/direction';
+import { PaddingSize } from '../../particles/dimensions/sizing';
+import { KibaIcon } from '../../particles/kibaIcon';
+import { Spacing } from '../../particles/spacing';
+import { Text, TextAlignment } from '../../particles/text';
 import { IMoleculeProps } from '../moleculeProps';
 
 interface IMessageDialogProps extends IMoleculeProps {

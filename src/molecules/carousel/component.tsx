@@ -3,10 +3,12 @@ import React from 'react';
 import { getClassName } from '@kibalabs/core';
 import { flattenChildren, IMultiAnyChildProps, useInterval, useRenderedRef, useScrollListener } from '@kibalabs/core/react';
 
-import { IconButton } from '../../atoms';
-import { Stack } from '../../layouts';
-import { Alignment, Direction } from '../../model';
-import { getScreenSizeValue, KibaIcon, ScreenSize } from '../../particles';
+import { IconButton } from '../../atoms/iconButton';
+import { Stack } from '../../layouts/stack';
+import { Alignment } from '../../model/alignment';
+import { Direction } from '../../model/direction';
+import { getScreenSizeValue, ScreenSize } from '../../particles/dimensions/sizing';
+import { KibaIcon } from '../../particles/kibaIcon';
 import { ResponsiveField } from '../../util';
 import { IMoleculeProps } from '../moleculeProps';
 import './styles.scss';

@@ -4,8 +4,12 @@ import { getClassName } from '@kibalabs/core';
 import { Link as CoreLink, OptionalProppedElement, useIsCoreRoutingEnabled } from '@kibalabs/core/react';
 
 import './styles.scss';
-import { Alignment, IComponentProps } from '../../model';
-import { IIconProps, LoadingSpinner, PaddingSize, Spacing } from '../../particles';
+import { Alignment } from '../../model/alignment';
+import type { IComponentProps } from '../../model/componentProps';
+import { PaddingSize } from '../../particles/dimensions/sizing';
+import type { IIconProps } from '../../particles/icon';
+import { LoadingSpinner } from '../../particles/loadingSpinner';
+import { Spacing } from '../../particles/spacing';
 
 
 export interface IButtonProps extends IComponentProps {

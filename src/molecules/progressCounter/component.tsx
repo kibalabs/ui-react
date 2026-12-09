@@ -2,9 +2,10 @@ import React from 'react';
 
 import { getClassName } from '@kibalabs/core';
 
-import { ProgressCounterItem } from '../../atoms';
-import { Direction } from '../../model';
-import { PaddingSize, Spacing } from '../../particles';
+import { ProgressCounterItem } from '../../atoms/progressCounterItem';
+import { Direction } from '../../model/direction';
+import { PaddingSize } from '../../particles/dimensions/sizing';
+import { Spacing } from '../../particles/spacing';
 import { IMoleculeProps } from '../moleculeProps';
 import './styles.scss';
 

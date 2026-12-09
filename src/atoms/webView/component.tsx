@@ -4,8 +4,8 @@ import { getClassName } from '@kibalabs/core';
 import { useInitialization } from '@kibalabs/core/react';
 
 import './styles.scss';
-import { IComponentProps } from '../../model';
-import { LoadingSpinner } from '../../particles';
+import type { IComponentProps } from '../../model/componentProps';
+import { LoadingSpinner } from '../../particles/loadingSpinner';
 
 
 export interface IWebViewProps extends IComponentProps {

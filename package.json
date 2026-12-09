@@ -61,7 +61,7 @@
     "markdown-to-jsx": "^9.11.0"
   },
   "devDependencies": {
-    "@kibalabs/build": "0.14.2-next.24",
+    "@kibalabs/build": "0.14.2-next.27",
     "@material-design-icons/svg": "0.14.15",
     "@storybook/addon-docs": "10.6.9",
     "@storybook/react-vite": "10.6.9",
