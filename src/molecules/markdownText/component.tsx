@@ -3,8 +3,9 @@ import React, { AnchorHTMLAttributes } from 'react';
 import { deepCompare, getClassName } from '@kibalabs/core';
 import MarkdownToJsx from 'markdown-to-jsx/react';
 
-import { Link, PrettyText } from '../../atoms';
-import { TextAlignment, TextTag } from '../../particles';
+import { Link } from '../../atoms/link';
+import { PrettyText } from '../../atoms/prettyText';
+import type { TextAlignment, TextTag } from '../../particles/text';
 import { getVariant } from '../../util';
 
 function MarkdownLink(props: AnchorHTMLAttributes<HTMLAnchorElement>): React.ReactElement {

@@ -3,8 +3,13 @@ import React from 'react';
 import { deepCompare, getClassName } from '@kibalabs/core';
 import MarkdownToJsx from 'markdown-to-jsx/react';
 
-import { BulletList, BulletText, Link, PrettyText } from '../../atoms';
-import { Box, Media, TextAlignment } from '../../particles';
+import { BulletList } from '../../atoms/bulletList';
+import { BulletText } from '../../atoms/bulletText';
+import { Link } from '../../atoms/link';
+import { PrettyText } from '../../atoms/prettyText';
+import { Box } from '../../particles/box';
+import { Media } from '../../particles/media';
+import { TextAlignment } from '../../particles/text';
 import { getVariant } from '../../util';
 
 function MarkdownParagraph(props: React.AnchorHTMLAttributes<HTMLAnchorElement> & { isInline: boolean | undefined }): React.ReactElement {

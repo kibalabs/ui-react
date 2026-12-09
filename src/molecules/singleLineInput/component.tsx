@@ -4,9 +4,11 @@ import { getClassName } from '@kibalabs/core';
 import { OptionalProppedElement } from '@kibalabs/core/react';
 
 import './styles.scss';
-import { Alignment, InputType } from '../../model';
-import { IIconProps, PaddingSize } from '../../particles';
-import { InputFrame } from '../inputFrame';
+import { Alignment } from '../../model/alignment';
+import { InputType } from '../../model/inputType';
+import { PaddingSize } from '../../particles/dimensions/sizing';
+import type { IIconProps } from '../../particles/icon';
+import { InputFrame } from '../inputFrame/component';
 import { IMoleculeProps } from '../moleculeProps';
 
 const getAutocompleteType = (inputType: InputType): string | undefined => {

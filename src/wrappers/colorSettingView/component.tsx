@@ -2,7 +2,7 @@ import React from 'react';
 
 import { camelCaseToKebabCase } from '@kibalabs/core';
 
-import { IColorGuide } from '../../particles';
+import type { IColorGuide } from '../../particles/colors';
 import { IWrapperProps } from '../wrapperProps';
 import { WrapperView } from '../wrappingComponent';
 

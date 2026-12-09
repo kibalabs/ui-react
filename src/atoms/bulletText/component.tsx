@@ -4,8 +4,8 @@ import { getClassName } from '@kibalabs/core';
 import { IOptionalSingleChildProps } from '@kibalabs/core/react';
 
 import './styles.scss';
-import { IComponentProps } from '../../model';
-import { IBulletListProps } from '../bulletList';
+import type { IComponentProps } from '../../model/componentProps';
+import type { IBulletListProps } from '../bulletList/component';
 
 
 export interface IBulletTextProps extends IComponentProps, IOptionalSingleChildProps<IBulletListProps> {

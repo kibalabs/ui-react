@@ -4,9 +4,9 @@ import { getClassName } from '@kibalabs/core';
 import { ISingleAnyChildProps } from '@kibalabs/core/react';
 
 import './styles.scss';
-import { Stack } from '../../layouts';
-import { IComponentProps } from '../../model';
-import { PaddingSize } from '../../particles';
+import { Stack } from '../../layouts/stack';
+import type { IComponentProps } from '../../model/componentProps';
+import { PaddingSize } from '../../particles/dimensions/sizing';
 import { KibaIcon } from '../../particles/kibaIcon';
 
 

@@ -3,7 +3,7 @@ import React from 'react';
 import { getClassName } from '@kibalabs/core';
 
 import './styles.scss';
-import { TextAlignment } from '../../particles';
+import type { TextAlignment } from '../../particles/text';
 import { ResponsiveField } from '../../util';
 import { IWrapperProps } from '../wrapperProps';
 import { WrapperView } from '../wrappingComponent';

@@ -3,10 +3,12 @@ import React from 'react';
 import { getClassName } from '@kibalabs/core';
 
 import './styles.scss';
-import { Direction, IComponentProps } from '../../model';
-import { ScreenSize, Spacing } from '../../particles';
+import type { IComponentProps } from '../../model/componentProps';
+import { Direction } from '../../model/direction';
+import { ScreenSize } from '../../particles/dimensions/sizing';
+import { Spacing } from '../../particles/spacing';
 import { ResponsiveField } from '../../util';
-import { ResponsiveHidingView } from '../../wrappers';
+import { ResponsiveHidingView } from '../../wrappers/responsiveHidingView';
 
 
 interface ILinePagerProps extends IComponentProps {

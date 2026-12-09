@@ -3,7 +3,7 @@ import React from 'react';
 import { getClassName } from '@kibalabs/core';
 
 import './styles.scss';
-import { InputFrame } from '../inputFrame';
+import { InputFrame } from '../inputFrame/component';
 import { IMoleculeProps } from '../moleculeProps';
 
 interface IMultiLineInputProps extends IMoleculeProps {

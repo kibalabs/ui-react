@@ -3,10 +3,12 @@ import React from 'react';
 import { getClassName } from '@kibalabs/core';
 import { flattenChildren, IMultiAnyChildProps } from '@kibalabs/core/react';
 
-import { Alignment, PaddingSizeProp } from '../..';
+import { Alignment } from '../../model/alignment';
+import type { PaddingSizeProp } from '../../particles/dimensions/sizing';
 import { ResponsiveField } from '../../util';
-import { IPaddingViewPaddingProps } from '../../wrappers';
-import { Grid, IGridItemProps } from '../grid';
+import type { IPaddingViewPaddingProps } from '../../wrappers/paddingView/component';
+import { Grid } from '../grid/component';
+import type { IGridItemProps } from '../grid/component';
 
 export interface IEqualGridProps extends IMultiAnyChildProps, IPaddingViewPaddingProps {
   id?: string;

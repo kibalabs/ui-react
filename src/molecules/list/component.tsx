@@ -6,7 +6,7 @@ import { IMultiChildProps, OptionalProppedElement } from '@kibalabs/core/react';
 import './styles.scss';
 import { IListItemProps, ListItem } from '../../atoms/listItem';
 import { IComponentProps } from '../../model';
-import { Divider } from '../../particles';
+import { Divider } from '../../particles/divider';
 
 // TODO(krishan711): move this somewhere else if it is used again
 type Omit<T, K extends keyof T> = Pick<T, Exclude<keyof T, K>>;

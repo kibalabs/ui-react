@@ -3,7 +3,11 @@ import React from 'react';
 import { getClassName } from '@kibalabs/core';
 import { flattenChildren, IMultiAnyChildProps, IOptionalSingleAnyChildProps } from '@kibalabs/core/react';
 
-import { Alignment, Direction, getFlexContentAlignment, getFlexItemAlignment, getPaddingSizeCss, PaddingSize, PaddingSizeProp, Spacing } from '../..';
+import { Alignment, getFlexContentAlignment, getFlexItemAlignment } from '../../model/alignment';
+import { Direction } from '../../model/direction';
+import { getPaddingSizeCss, PaddingSize } from '../../particles/dimensions/sizing';
+import type { PaddingSizeProp } from '../../particles/dimensions/sizing';
+import { Spacing } from '../../particles/spacing';
 import { CssConverter, ResponsiveField, responsiveValueToCss } from '../../util';
 import { IPaddingViewPaddingProps, PaddingView } from '../../wrappers/paddingView';
 

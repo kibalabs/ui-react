@@ -4,7 +4,7 @@ import { getClassName } from '@kibalabs/core';
 import { ISingleAnyChildProps } from '@kibalabs/core/react';
 
 import { CollapsibleBox } from './component';
-import { IComponentProps } from '../../model';
+import type { IComponentProps } from '../../model/componentProps';
 
 interface IStatefulCollapsibleBoxProps extends IComponentProps, ISingleAnyChildProps {
   headerView: React.ReactNode;

@@ -4,7 +4,8 @@ import { getClassName } from '@kibalabs/core';
 import { getIsRunningOnBrowser, IMultiAnyChildProps, useInitialization } from '@kibalabs/core/react';
 
 import { GlobalCss } from './globalCss';
-import { BackgroundView, IBackgroundConfig } from '../wrappers';
+import { BackgroundView } from '../wrappers/backgroundView';
+import type { IBackgroundConfig } from '../wrappers/backgroundView/component';
 
 import 'lazysizes';
 import 'lazysizes/plugins/attrchange/ls.attrchange.js';
