@@ -12,6 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 ### Changed
 - [MINOR] Replaced lazysizes with the browser's native lazy loading: `Image` and `WebView` with `isLazyLoadable` set `loading="lazy"` and always have their `src`, so the `lazyload`/`lazyloaded` classes and the `<noscript>` image fallback are gone
 - [PATCH] Updated `@kibalabs/build` to 0.15.2, extended its base tsconfig and fixed the type errors from `noUncheckedIndexedAccess`
+- [PATCH] Updated the `@kibalabs/core` dev dependency to 0.8.1 (the peer range stays `^0.8.0`)
 
 ### Removed
 
