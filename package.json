@@ -60,7 +60,7 @@
     "markdown-to-jsx": "^9.11.0"
   },
   "devDependencies": {
-    "@kibalabs/build": "0.15.1-next.1",
+    "@kibalabs/build": "0.15.1",
     "@kibalabs/core": "0.7.2-next.17",
     "@material-design-icons/svg": "0.14.15",
     "@storybook/addon-docs": "10.6.9",
