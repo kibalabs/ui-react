@@ -17,6 +17,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 ### Changed
 - [PATCH] Updated `@kibalabs/build` to 0.14.2-next.21 and migrated linting from ESLint to Oxlint.
 - [PATCH] Updated `@kibalabs/build` to 0.14.2-next.27 and fixed import cycles and floating promises.
+- [PATCH] Updated `@kibalabs/build` to 0.15.1 and removed the duplicate `'h1'` and `'h2'` from `TextTag`
 - [MINOR] Changed `KibaIcon`'s runtime fallback to the icon set versions the vite plugin bundles (ionicons v8, material icons from `@material-design-icons/svg`, remixicon v4)
 - [MINOR] Changed `KibaIcon` to fetch each icon once per page (shared between instances), retry once and ignore responses for a previous `iconId`
 - [MINOR] Changed `AppDownloadButton` to use bundled badges (loaded lazily) instead of `assets-cdn.kiba.dev`
