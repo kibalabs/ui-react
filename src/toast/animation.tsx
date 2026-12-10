@@ -65,7 +65,7 @@ export const keyFramesToCss = (keyFrames: IKeyFrames): string => {
     // if (current === '0' || current === '100') {
     //   return output;
     // }
-    return `${accumulator}\n${current}% {${themeToCss(keyFrames[current])}}`;
+    return `${accumulator}\n${current}% {${themeToCss(keyFrames[current]!)}}`;
   }, '');
   return output;
 };

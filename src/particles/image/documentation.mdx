@@ -66,10 +66,6 @@ Images from supported CDNs automatically get `srcset` for responsive loading.
   .KibaImage {
     border-radius: var(--kiba-border-radius);
 
-    &.lazyloaded {
-      transition: opacity 0.15s;
-    }
-
     &.circular, &.profile {
       border-radius: 50%;
     }
@@ -83,4 +79,4 @@ Images from supported CDNs automatically get `srcset` for responsive loading.
 
 ### Lazy Loading
 
-Set `isLazyLoadable={true}` for lazy loading. Requires the [lazysizes](https://github.com/aFarkas/lazysizes) library. The component adds `.lazyload` / `.lazyloaded` classes automatically.
+Set `isLazyLoadable={true}` to use the browser's native `loading="lazy"` attribute; by default, the image loads eagerly.

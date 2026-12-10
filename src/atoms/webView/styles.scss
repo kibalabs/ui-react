@@ -22,18 +22,8 @@
     height: 100%;
     width: 100%;
     border: none;
-    .no-js &.lazyload {
-      display: none;
-    }
-    &.lazyload,
-    &.lazyloading,
     &.isLoading {
       opacity: 0;
-    }
-    &.lazyloaded {
-      display: block;
-      opacity: 1;
-      transition: opacity 0.15s;
     }
   }
 }

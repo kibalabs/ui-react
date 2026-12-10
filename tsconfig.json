@@ -1,1 +1,4 @@
-{}
+{
+  "extends": "@kibalabs/build/scripts/typing/tsconfig.base.json",
+  "include": ["src"]
+}

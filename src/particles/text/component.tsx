@@ -50,14 +50,14 @@ export const getTextTag = (variant?: string): TextTag => {
   }
   const textVariants = variant.split('-').reduce((current: TextTag[], value: string): TextTag[] => {
     if (value in textVariantTagMapping) {
-      current.push(textVariantTagMapping[value]);
+      current.push(textVariantTagMapping[value]!);
     }
     if (value in styleVariantTagMapping) {
-      current.push(styleVariantTagMapping[value]);
+      current.push(styleVariantTagMapping[value]!);
     }
     return current;
   }, []);
-  return textVariants.length > 0 ? textVariants[textVariants.length - 1] : 'span';
+  return textVariants.length > 0 ? textVariants[textVariants.length - 1]! : 'span';
 };
 
 export interface ITextProps extends IComponentProps, ISingleAnyChildProps {

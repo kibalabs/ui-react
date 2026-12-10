@@ -5,7 +5,7 @@ export const valueToCss = (value: string): string => {
     const strippedValue = value.substring(1);
     const strippedValueParts = strippedValue.split('.');
     const referenceType = strippedValueParts[0];
-    const referenceValue = strippedValueParts[1];
+    const referenceValue = strippedValueParts[1]!;
     if (referenceType === 'colors') {
       return `var(--kiba-color-${camelCaseToKebabCase(referenceValue)})`;
     }

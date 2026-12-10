@@ -52,7 +52,7 @@ const paddingSizeToVarName: Record<string, string> = {
 
 export const getPaddingSizeCss = (size: PaddingSizeProp): string => {
   if (size in paddingSizeToVarName) {
-    return paddingSizeToVarName[size];
+    return paddingSizeToVarName[size]!;
   }
   const capitalizedSize = size.charAt(0).toUpperCase() + size.slice(1);
   const fieldName = size.startsWith('padding') ? size : `padding${capitalizedSize}`;
