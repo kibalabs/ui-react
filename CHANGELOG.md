@@ -22,6 +22,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 - [MINOR] Changed `AppDownloadButton` to use bundled badges (loaded lazily) instead of `assets-cdn.kiba.dev`
 - [PATCH] Changed `Carousel` to use ionicons chevrons
 - [MAJOR] Use `@kibalabs/core/react` instead of `@kibalabs/core-react`, `react-router` is now a peer dependency
+- [MAJOR] Changed `@kibalabs/core` to a peer dependency, so an app gets one copy of it (two copies give mismatched types and separate state). Apps must depend on `@kibalabs/core` themselves
 - [MINOR] Correction for using `childSizeResponsive.base` size in `EqualGrid`
 - [MINOR] Fix `Box` and `Stack` to not inherit sizing props from parent when not intended
 
