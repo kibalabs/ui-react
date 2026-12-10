@@ -33,7 +33,12 @@ jobs:
           tags: ${{ env.DOCKER_IMAGE }}
       - name: Calculate commit count since last tag
         id: vars
-        run: echo ::set-output name=commit_count::$(git rev-list $(git describe --tags --abbrev=0)..HEAD --count)
+        # NOTE(krishan711): merging a version bump starts this before the Release workflow tags it, so the count would be from the previous tag. The tag's own run publishes that version
+        run: |
+          echo "commit_count=$(git rev-list $(git describe --tags --abbrev=0)..HEAD --count)" >> "$GITHUB_OUTPUT"
+          if git rev-parse -q --verify "refs/tags/v$(jq -r .version package.json)" > /dev/null; then
+            echo "is_version_released=true" >> "$GITHUB_OUTPUT"
+          fi
       - name: Extract built package from Docker
         run: |
           docker create --name temp-container $DOCKER_IMAGE
@@ -47,7 +52,7 @@ jobs:
       - name: Update npm to latest
         run: npm install -g npm@latest
       - name: Publish next package to npm
-        if: steps.vars.outputs.commit_count != '0' && github.ref == 'refs/heads/main'
+        if: steps.vars.outputs.commit_count != '0' && steps.vars.outputs.is_version_released == 'true' && github.ref == 'refs/heads/main'
         run: npx kiba-publish --next --next-version ${{ steps.vars.outputs.commit_count }}
       - name: Publish package to npm
         if: startsWith(github.ref, 'refs/tags/v')
