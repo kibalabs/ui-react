@@ -1,6 +1,6 @@
 {
   "name": "@kibalabs/ui-react",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "description": "React UI component library for building projects at Kiba Labs (with toasts and dropzones)",
   "license": "MIT",
   "repository": {
@@ -61,7 +61,7 @@
   },
   "devDependencies": {
     "@kibalabs/build": "0.15.1",
-    "@kibalabs/core": "0.7.2-next.17",
+    "@kibalabs/core": "0.8.0",
     "@material-design-icons/svg": "0.14.15",
     "@storybook/addon-docs": "10.6.9",
     "@storybook/react-vite": "10.6.9",
@@ -81,7 +81,7 @@
     "storybook": "10.6.9"
   },
   "peerDependencies": {
-    "@kibalabs/core": "^0.7.2-next.17",
+    "@kibalabs/core": "^0.8.0",
     "@material-design-icons/svg": ">=0.14.0",
     "bootstrap-icons": "^1.0.0",
     "feather-icons": "^4.0.0",
