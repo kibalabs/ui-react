@@ -8,6 +8,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 ## [Unreleased]
 
 ### Added
+
+### Changed
+
+### Removed
+
+## [0.13.0] - 2026-12-10
+
+### Added
 - [MINOR] Added `@kibalabs/ui-react/vite-plugin` with `kibaIconsPlugin` to bundle the icons used with `KibaIcon` at build time, icon packages (`ionicons`, `@material-design-icons/svg`, `bootstrap-icons`, `feather-icons`, `remixicon`) are optional peer dependencies
 - [MINOR] Added `kibaFontsPlugin` to `@kibalabs/ui-react/vite-plugin` to self-host the Google Fonts an app imports, downloading them at build time and preloading the main file of each family
 - [MINOR] Added `registerKibaIcons` to register svgs that `KibaIcon` renders without fetching
@@ -23,7 +31,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 - [MINOR] Changed `AppDownloadButton` to use bundled badges (loaded lazily) instead of `assets-cdn.kiba.dev`
 - [PATCH] Changed `Carousel` to use ionicons chevrons
 - [MAJOR] Use `@kibalabs/core/react` instead of `@kibalabs/core-react`, `react-router` is now a peer dependency
-- [MAJOR] Changed `@kibalabs/core` to a peer dependency, so an app gets one copy of it (two copies give mismatched types and separate state). Apps must depend on `@kibalabs/core` themselves
+- [MAJOR] Changed `@kibalabs/core` to a peer dependency (`^0.8.0`), so an app gets one copy of it (two copies give mismatched types and separate state). Apps must depend on `@kibalabs/core` themselves
 - [MINOR] Correction for using `childSizeResponsive.base` size in `EqualGrid`
 - [MINOR] Fix `Box` and `Stack` to not inherit sizing props from parent when not intended
 
