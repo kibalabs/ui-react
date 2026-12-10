@@ -1,6 +1,6 @@
 {
   "name": "@kibalabs/ui-react",
-  "version": "0.13.1",
+  "version": "0.13.2",
   "description": "React UI component library for building projects at Kiba Labs (with toasts and dropzones)",
   "license": "MIT",
   "repository": {
