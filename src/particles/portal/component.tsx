@@ -72,10 +72,10 @@ export const Portal = ({
     if (!anchorElementNodeRect) {
       return;
     }
-    setPositionTop(anchorElementNodeRect.top + getOffsetTop(anchorElementNodeRect, props.placement.split('-')[0]));
-    setMaxHeight(window.innerHeight - anchorElementNodeRect.top - getOffsetTop(anchorElementNodeRect, props.placement.split('-')[0]));
-    setPositionLeft(anchorElementNodeRect.left + getOffsetLeft(anchorElementNodeRect, props.placement.split('-')[1]));
-    setMaxWidth(window.innerWidth - anchorElementNodeRect.left - getOffsetLeft(anchorElementNodeRect, props.placement.split('-')[1]));
+    setPositionTop(anchorElementNodeRect.top + getOffsetTop(anchorElementNodeRect, props.placement.split('-')[0]!));
+    setMaxHeight(window.innerHeight - anchorElementNodeRect.top - getOffsetTop(anchorElementNodeRect, props.placement.split('-')[0]!));
+    setPositionLeft(anchorElementNodeRect.left + getOffsetLeft(anchorElementNodeRect, props.placement.split('-')[1]!));
+    setMaxWidth(window.innerWidth - anchorElementNodeRect.left - getOffsetLeft(anchorElementNodeRect, props.placement.split('-')[1]!));
     setAnchorHeight(anchorElementNodeRect.height);
     setAnchorWidth(anchorElementNodeRect.width);
   }, [props.anchorElement, props.placement]);

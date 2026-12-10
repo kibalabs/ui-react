@@ -70,7 +70,7 @@ export function WebView({
       <noscript>
         <iframe
           id={props.id && `${props.id}-iframe`}
-          className={getClassName('web-view-iframe', 'unlazy')}
+          className={getClassName('web-view-iframe')}
           title={title}
           key={currentUrl}
           src={currentUrl}
@@ -94,11 +94,11 @@ export function WebView({
           )}
           <iframe
             id={props.id && `${props.id}-iframe`}
-            className={getClassName('web-view-iframe', props.isLazyLoadable ? 'lazyload' : 'unlazy', isLoading && 'isLoading')}
+            className={getClassName('web-view-iframe', isLoading && 'isLoading')}
             title={title}
             key={currentUrl}
-            src={props.isLazyLoadable ? undefined : currentUrl}
-            data-src={props.isLazyLoadable ? currentUrl : undefined}
+            loading={props.isLazyLoadable ? 'lazy' : undefined}
+            src={currentUrl}
             onLoad={handleOnLoad}
             onError={handleOnError}
             allow={permissions.join(';')}

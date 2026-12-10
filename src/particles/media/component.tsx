@@ -43,7 +43,7 @@ const getContentType = async (source: string, useGet = false): Promise<string | 
       if (contentTypeParts.length === 0) {
         return Promise.resolve(null);
       }
-      return Promise.resolve(contentTypeParts[0]);
+      return Promise.resolve(contentTypeParts[0]!);
     });
 };
 

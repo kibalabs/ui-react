@@ -7,10 +7,6 @@ import { GlobalCss } from './globalCss';
 import { BackgroundView } from '../wrappers/backgroundView';
 import type { IBackgroundConfig } from '../wrappers/backgroundView/component';
 
-import 'lazysizes';
-import 'lazysizes/plugins/attrchange/ls.attrchange.js';
-import 'lazysizes/plugins/respimg/ls.respimg.js';
-
 export interface IKibaAppProps extends IMultiAnyChildProps {
   isRehydrating?: boolean;
   isFullPageApp?: boolean;
@@ -25,12 +21,6 @@ export function KibaApp(props: IKibaAppProps): React.ReactElement {
   const [isRunningOnBrowser, setIsRunningOnBrowser] = React.useState<boolean>(!props.isRehydrating);
   useInitialization((): void => {
     setIsRunningOnBrowser(getIsRunningOnBrowser());
-    if (isRunningOnBrowser) {
-      // @ts-ignore
-      window.lazySizes.cfg = window.lazySizes.cfg || {};
-      // @ts-ignore
-      window.lazySizes.cfg.minSize = 20;
-    }
   });
   const extraGlobalCssStyle = props.extraGlobalCss ? <style dangerouslySetInnerHTML={{ __html: props.extraGlobalCss }} /> : null;
   const extraCssStyle = props.extraCss ? <style dangerouslySetInnerHTML={{ __html: props.extraCss }} /> : null;

@@ -92,7 +92,7 @@ const getStylesheetUrl = (value: string): string | null => {
 };
 
 const getContentType = (headers: Headers): string => {
-  return (headers.get('content-type') ?? '').split(';')[0].trim().toLowerCase();
+  return (headers.get('content-type') ?? '').split(';')[0]!.trim().toLowerCase();
 };
 
 const fetchContent = async (url: string, allowedHost: string, maxSize: number): Promise<{ content: Buffer; contentType: string }> => {
@@ -141,7 +141,7 @@ const parseStylesheet = (css: string): IFontFace[] => {
   const faces = [...css.matchAll(FONT_FACE_REGEX)].map((match): IFontFace => {
     const descriptors: [string, string][] = [];
     let fontUrl: string | null = null;
-    match[2].split(';').map((declaration) => declaration.trim()).filter((declaration) => declaration.length > 0).forEach((declaration) => {
+    match[2]!.split(';').map((declaration) => declaration.trim()).filter((declaration) => declaration.length > 0).forEach((declaration) => {
       const separatorIndex = declaration.indexOf(':');
       if (separatorIndex < 0) {
         throw new Error(`unexpected declaration in @font-face: ${declaration}`);
@@ -274,7 +274,7 @@ export const kibaFontsPlugin = (options: IKibaFontsPluginOptions = {}): Plugin =
     }
     const fontUrls = [...new Set(faces.map((face) => face.fontUrl))];
     const fonts = await Promise.all(fontUrls.map((fontUrl) => loadFont(fontUrl)));
-    return { faces, fonts: new Map(fontUrls.map((fontUrl, index) => [fontUrl, fonts[index]])), preloadFontUrls: getPreloadFontUrls(faces) };
+    return { faces, fonts: new Map(fontUrls.map((fontUrl, index) => [fontUrl, fonts[index]!])), preloadFontUrls: getPreloadFontUrls(faces) };
   };
 
   // NOTE(krishan711): a failed download leaves the @import as it is (so the browser loads it from google) and is warned about once
@@ -308,7 +308,7 @@ export const kibaFontsPlugin = (options: IKibaFontsPluginOptions = {}): Plugin =
   };
 
   const getUsedFontKeys = (content: string): string[] => {
-    return [...content.matchAll(PLACEHOLDER_REGEX)].map((match) => match[1]);
+    return [...content.matchAll(PLACEHOLDER_REGEX)].map((match) => match[1]!);
   };
 
   const hasStylesheetUrl = (content: string): boolean => {
@@ -340,7 +340,7 @@ export const kibaFontsPlugin = (options: IKibaFontsPluginOptions = {}): Plugin =
         const links = [...code.matchAll(LINK_TAG_REGEX)].map((match) => {
           const getAttribute = (name: string): string | null => {
             const attributeMatch = match[0].match(new RegExp(`\\s${name}\\s*=\\s*(?:"([^"]*)"|'([^']*)'|([^\\s"'>]+))`, 'i'));
-            return attributeMatch ? (attributeMatch[1] ?? attributeMatch[2] ?? attributeMatch[3]) : null;
+            return attributeMatch ? (attributeMatch[1] ?? attributeMatch[2] ?? attributeMatch[3])! : null;
           };
           const isStylesheet = (getAttribute('rel') ?? '').toLowerCase().split(/\s+/).includes('stylesheet') && getAttribute('media') === null;
           return { tag: match[0], url: isStylesheet ? getStylesheetUrl((getAttribute('href') ?? '').replace(/&amp;/g, '&')) : null };

@@ -64,29 +64,13 @@ export function Image({
     <React.Fragment>
       <img
         id={props.id}
-        className={getClassName(Image.displayName, className, props.isLazyLoadable ? 'lazyload' : 'unlazy', props.isCenteredHorizontally && 'centered', ...(variant?.split('-') || []))}
+        className={getClassName(Image.displayName, className, props.isCenteredHorizontally && 'centered', ...(variant?.split('-') || []))}
         style={imageStyles}
-        src={props.isLazyLoadable ? undefined : source}
-        data-src={props.isLazyLoadable ? source : undefined}
-        sizes={isSourceResponsive && !props.isLazyLoadable ? 'auto' : undefined}
-        data-sizes={isSourceResponsive && props.isLazyLoadable ? 'auto' : undefined}
-        srcSet={isSourceResponsive && !props.isLazyLoadable ? getResponsiveImageString(source) : undefined}
-        data-srcset={isSourceResponsive && props.isLazyLoadable ? getResponsiveImageString(source) : undefined}
+        loading={props.isLazyLoadable ? 'lazy' : undefined}
+        sizes={isSourceResponsive ? 'auto' : undefined}
+        srcSet={isSourceResponsive ? getResponsiveImageString(source) : undefined}
         alt={props.alternativeText}
       />
-      {props.isLazyLoadable && (
-        <noscript>
-          <img
-            id={props.id}
-            className={getClassName(Image.displayName, className, 'unlazy', props.isCenteredHorizontally && 'centered', ...(variant?.split('-') || []))}
-            style={imageStyles}
-            src={props.source}
-            sizes={isSourceResponsive ? 'auto' : undefined}
-            srcSet={isSourceResponsive ? getResponsiveImageString(props.source) : undefined}
-            alt={props.alternativeText}
-          />
-        </noscript>
-      )}
     </React.Fragment>
   );
 }
