@@ -66,6 +66,7 @@ export function Image({
         id={props.id}
         className={getClassName(Image.displayName, className, props.isCenteredHorizontally && 'centered', ...(variant?.split('-') || []))}
         style={imageStyles}
+        src={source}
         loading={props.isLazyLoadable ? 'lazy' : undefined}
         sizes={isSourceResponsive ? 'auto' : undefined}
         srcSet={isSourceResponsive ? getResponsiveImageString(source) : undefined}
