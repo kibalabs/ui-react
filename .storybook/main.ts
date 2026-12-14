@@ -8,6 +8,19 @@ import { kibaIconsPlugin } from '../src/vitePlugin/index.ts';
 const config: StorybookConfig = {
   framework: '@storybook/react-vite',
   stories: ['../src/**/*.mdx', '../src/**/*.stories.@(js|jsx|ts|tsx)'],
+  storySorts: [{
+    order: [
+      'Introduction',
+      ['Welcome', 'Architecture', 'Theming'],
+      'Particles',
+      'Atoms',
+      'Molecules',
+      'Layouts',
+      'Wrappers',
+      'Extras',
+      '*',
+    ],
+  }],
   staticDirs: ['./public'],
   addons: [
     {
