@@ -1,5 +1,5 @@
 # Stage 1: build
-FROM node:26.14.0 AS build
+FROM node:26.15.1 AS build
 
 WORKDIR /app
 COPY makefile .
